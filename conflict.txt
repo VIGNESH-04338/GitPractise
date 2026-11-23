@@ -1,1 +1,2 @@
 Content modified in master branch
+Content modified in conflict branch
